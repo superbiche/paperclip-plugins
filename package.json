@@ -2,6 +2,7 @@
   "name": "@superbiche/paperclip-plugins",
   "version": "0.0.0",
   "private": true,
+  "packageManager": "pnpm@10.16.1",
   "description": "External plugins for paperclipai/paperclip — ecosystem extensions that subscribe to domain events, register UI surfaces, or bridge to external services.",
   "type": "module",
   "license": "MIT",
