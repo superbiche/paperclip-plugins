@@ -1,6 +1,7 @@
 {
   "name": "@superbiche/paperclip-ntfy-notifier",
   "version": "0.0.0",
+  "private": true,
   "description": "External Paperclip plugin that pushes agent-run and issue-lifecycle events to ntfy.sh.",
   "type": "module",
   "license": "MIT",

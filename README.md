@@ -52,6 +52,8 @@ To ship a change:
 
 Each plugin versions independently — a change to the ntfy notifier doesn't bump unrelated packages.
 
+A package keeps `"private": true` until its first publication is decided: `changeset publish` skips it, so a push to `main` cannot publish it. To publish one for the first time, remove that field.
+
 ## Contributing
 
 Plugin ideas welcome. Open an issue describing the integration shape before scaffolding a package; we want to keep the catalog focused and avoid duplication with adapter-side functionality. If your use case is specific to an agent CLI wrapper rather than cross-cutting orchestration, it likely belongs in [`paperclip-adapters`](https://github.com/superbiche/paperclip-adapters) instead.
